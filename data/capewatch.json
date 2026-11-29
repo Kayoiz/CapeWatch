@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "status": {
-  "lastCheckAt": "2026-11-28T23:24:39Z",
-  "lastResult": "0 new, 0 changed",
+  "lastCheckAt": "2026-11-29T15:09:33Z",
+  "lastResult": "0 new, 1 changed",
   "capeCount": 51
  },
  "capes": {
@@ -970,7 +970,8 @@
    "shortRu": "**Мероприятие по билетам** в **Сантьяго (Чили)**. Посетители получают плащ **по email**.",
    "source": "baseline",
    "textureId": "fe8a02dfe9e390e44ff33d69feef9d3943f76d3901015bbd50f0b67722d288bd",
-   "wikiTitle": "Moonlight Trail Cape"
+   "wikiTitle": "Moonlight Trail Cape",
+   "remindedAt": "2026-11-29T15:09:33Z"
   },
   "new-year-2011": {
    "apiAlias": null,
@@ -1531,6 +1532,19 @@
    "textFr": "Snow Golem Cape : une nouvelle cape a été repérée.",
    "textDe": "Snow Golem Cape: ein neuer Umhang wurde gefunden.",
    "textRu": "Snow Golem Cape: найден новый плащ."
+  },
+  "20261129-1509-moonlight-trail-ending": {
+   "at": "2026-11-29T15:09:33Z",
+   "type": "ending",
+   "capeId": "moonlight-trail",
+   "capeName": "Moonlight Trail Cape",
+   "textEn": "Moonlight Trail Cape: the promotion ends within 48 hours.",
+   "textHe": "Moonlight Trail Cape: המבצע נגמר בתוך 48 שעות.",
+   "textEs": "Moonlight Trail Cape: la promoción termina en menos de 48 horas.",
+   "textPt": "Moonlight Trail Cape: a promoção acaba em menos de 48 horas.",
+   "textFr": "Moonlight Trail Cape : la promotion se termine dans moins de 48 heures.",
+   "textDe": "Moonlight Trail Cape: die Aktion endet in weniger als 48 Stunden.",
+   "textRu": "Moonlight Trail Cape: акция закончится в течение 48 часов."
   }
  }
 }
