@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "status": {
-  "lastCheckAt": "2026-11-30T18:29:49Z",
-  "lastResult": "0 new, 0 changed",
+  "lastCheckAt": "2026-12-02T01:22:15Z",
+  "lastResult": "0 new, 1 changed",
   "capeCount": 51
  },
  "capes": {
@@ -941,7 +941,7 @@
      "ru": "примерно через 30 дней после закрытия мероприятия в Сантьяго (около 30 декабря 2026 г.)"
     }
    },
-   "availability": "available",
+   "availability": "ended",
    "availableFrom": "2026-10-08",
    "availableUntil": "2026-11-30",
    "category": "event-physical",
@@ -1545,6 +1545,19 @@
    "textFr": "Moonlight Trail Cape : la promotion se termine dans moins de 48 heures.",
    "textDe": "Moonlight Trail Cape: die Aktion endet in weniger als 48 Stunden.",
    "textRu": "Moonlight Trail Cape: акция закончится в течение 48 часов."
+  },
+  "20261202-0122-moonlight-trail-ended": {
+   "at": "2026-12-02T01:22:15Z",
+   "type": "ended",
+   "capeId": "moonlight-trail",
+   "capeName": "Moonlight Trail Cape",
+   "textEn": "Moonlight Trail Cape: the promotion has ended.",
+   "textHe": "Moonlight Trail Cape: המבצע הסתיים.",
+   "textEs": "Moonlight Trail Cape: la promoción terminó.",
+   "textPt": "Moonlight Trail Cape: a promoção acabou.",
+   "textFr": "Moonlight Trail Cape : la promotion est terminée.",
+   "textDe": "Moonlight Trail Cape: die Aktion ist beendet.",
+   "textRu": "Moonlight Trail Cape: акция завершена."
   }
  }
 }
