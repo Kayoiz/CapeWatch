@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "status": {
-  "lastCheckAt": "2026-12-21T14:23:03Z",
-  "lastResult": "0 new, 0 changed",
-  "capeCount": 51
+  "lastCheckAt": "2026-12-22T00:05:49Z",
+  "lastResult": "3 new, 0 changed",
+  "capeCount": 54
  },
  "capes": {
   "15th-anniversary": {
@@ -296,6 +296,36 @@
    "source": "baseline",
    "textureId": "ca35c56efe71ed290385f4ab5346a1826b546a54d519e6a3ff01efa01acce81",
    "wikiTitle": "Cobalt Cape"
+  },
+  "cold-shoulder": {
+   "name": "Cold Shoulder Cape",
+   "wikiTitle": "Cold Shoulder Cape",
+   "textureId": "55032453be4d78f15d16b12c39147fbf904a25c026e977173eb16d095d81eb9b",
+   "editions": [
+    "java",
+    "bedrock"
+   ],
+   "category": "other",
+   "availability": "announced",
+   "availableFrom": null,
+   "availableUntil": null,
+   "releaseDate": "2026-12-22",
+   "source": "robot",
+   "detectedAt": "2026-12-22T00:05:49Z",
+   "obtainEn": "A new cape, **Cold Shoulder Cape**, was found on the Minecraft Wiki. **Check the official Minecraft news** for how to get it.",
+   "shortEn": "**New cape.** Check the official Minecraft news for how to get it.",
+   "obtainHe": "נמצאה גלימה חדשה, **Cold Shoulder Cape**, בוויקי של Minecraft. **בדקו בחדשות הרשמיות של Minecraft** איך משיגים אותה.",
+   "shortHe": "**גלימה חדשה.** בדקו בחדשות הרשמיות של Minecraft איך משיגים אותה.",
+   "obtainEs": "Se encontró una capa nueva, **Cold Shoulder Cape**, en la wiki de Minecraft. **Consulta las noticias oficiales de Minecraft** para saber cómo conseguirla.",
+   "shortEs": "**Capa nueva.** Consulta las noticias oficiales de Minecraft para conseguirla.",
+   "obtainPt": "Uma capa nova, **Cold Shoulder Cape**, foi encontrada na wiki do Minecraft. **Veja as notícias oficiais do Minecraft** para saber como conseguir.",
+   "shortPt": "**Capa nova.** Veja as notícias oficiais do Minecraft para conseguir.",
+   "obtainFr": "Une nouvelle cape, **Cold Shoulder Cape**, a été repérée sur le wiki Minecraft. **Consultez les actualités officielles de Minecraft** pour savoir comment l’obtenir.",
+   "shortFr": "**Nouvelle cape.** Consultez les actualités officielles de Minecraft pour l’obtenir.",
+   "obtainDe": "Ein neuer Umhang, **Cold Shoulder Cape**, wurde im Minecraft-Wiki gefunden. **Sieh in den offiziellen Minecraft-News nach**, wie du ihn bekommst.",
+   "shortDe": "**Neuer Umhang.** Sieh in den offiziellen Minecraft-News nach, wie du ihn bekommst.",
+   "obtainRu": "В вики Minecraft появился новый плащ — **Cold Shoulder Cape**. **Как его получить, смотрите в официальных новостях Minecraft**.",
+   "shortRu": "**Новый плащ.** Как получить — в официальных новостях Minecraft."
   },
   "common": {
    "apiAlias": "Common",
@@ -1055,6 +1085,36 @@
    "textureId": "28de4a81688ad18b49e735a273e086c18f1e3966956123ccb574034c06f5d336",
    "wikiTitle": "Pan Cape"
   },
+  "pounce": {
+   "name": "Pounce Cape",
+   "wikiTitle": "Pounce Cape",
+   "textureId": "68132f1cd400305b4f8e96657cafb8b3449aefd22cb543061a9854c80a9b51e0",
+   "editions": [
+    "java",
+    "bedrock"
+   ],
+   "category": "other",
+   "availability": "announced",
+   "availableFrom": null,
+   "availableUntil": null,
+   "releaseDate": "2026-12-22",
+   "source": "robot",
+   "detectedAt": "2026-12-22T00:05:49Z",
+   "obtainEn": "A new cape, **Pounce Cape**, was found on the Minecraft Wiki. **Check the official Minecraft news** for how to get it.",
+   "shortEn": "**New cape.** Check the official Minecraft news for how to get it.",
+   "obtainHe": "נמצאה גלימה חדשה, **Pounce Cape**, בוויקי של Minecraft. **בדקו בחדשות הרשמיות של Minecraft** איך משיגים אותה.",
+   "shortHe": "**גלימה חדשה.** בדקו בחדשות הרשמיות של Minecraft איך משיגים אותה.",
+   "obtainEs": "Se encontró una capa nueva, **Pounce Cape**, en la wiki de Minecraft. **Consulta las noticias oficiales de Minecraft** para saber cómo conseguirla.",
+   "shortEs": "**Capa nueva.** Consulta las noticias oficiales de Minecraft para conseguirla.",
+   "obtainPt": "Uma capa nova, **Pounce Cape**, foi encontrada na wiki do Minecraft. **Veja as notícias oficiais do Minecraft** para saber como conseguir.",
+   "shortPt": "**Capa nova.** Veja as notícias oficiais do Minecraft para conseguir.",
+   "obtainFr": "Une nouvelle cape, **Pounce Cape**, a été repérée sur le wiki Minecraft. **Consultez les actualités officielles de Minecraft** pour savoir comment l’obtenir.",
+   "shortFr": "**Nouvelle cape.** Consultez les actualités officielles de Minecraft pour l’obtenir.",
+   "obtainDe": "Ein neuer Umhang, **Pounce Cape**, wurde im Minecraft-Wiki gefunden. **Sieh in den offiziellen Minecraft-News nach**, wie du ihn bekommst.",
+   "shortDe": "**Neuer Umhang.** Sieh in den offiziellen Minecraft-News nach, wie du ihn bekommst.",
+   "obtainRu": "В вики Minecraft появился новый плащ — **Pounce Cape**. **Как его получить, смотрите в официальных новостях Minecraft**.",
+   "shortRu": "**Новый плащ.** Как получить — в официальных новостях Minecraft."
+  },
   "prismarine": {
    "apiAlias": "Prismarine",
    "availability": "exclusive",
@@ -1390,6 +1450,36 @@
    "textureId": "f9a76537647989f9a0b6d001e320dac591c359e9e61a31f4ce11c88f207f0ad4",
    "wikiTitle": "Vanilla Cape"
   },
+  "winter-wings": {
+   "name": "Winter Wings Cape",
+   "wikiTitle": "Winter Wings Cape",
+   "textureId": "1c4803aeca9de2a7a493a400313d084db932e2a5f512461cbc2e5586850b55a0",
+   "editions": [
+    "java",
+    "bedrock"
+   ],
+   "category": "other",
+   "availability": "announced",
+   "availableFrom": null,
+   "availableUntil": null,
+   "releaseDate": "2026-12-22",
+   "source": "robot",
+   "detectedAt": "2026-12-22T00:05:49Z",
+   "obtainEn": "A new cape, **Winter Wings Cape**, was found on the Minecraft Wiki. **Check the official Minecraft news** for how to get it.",
+   "shortEn": "**New cape.** Check the official Minecraft news for how to get it.",
+   "obtainHe": "נמצאה גלימה חדשה, **Winter Wings Cape**, בוויקי של Minecraft. **בדקו בחדשות הרשמיות של Minecraft** איך משיגים אותה.",
+   "shortHe": "**גלימה חדשה.** בדקו בחדשות הרשמיות של Minecraft איך משיגים אותה.",
+   "obtainEs": "Se encontró una capa nueva, **Winter Wings Cape**, en la wiki de Minecraft. **Consulta las noticias oficiales de Minecraft** para saber cómo conseguirla.",
+   "shortEs": "**Capa nueva.** Consulta las noticias oficiales de Minecraft para conseguirla.",
+   "obtainPt": "Uma capa nova, **Winter Wings Cape**, foi encontrada na wiki do Minecraft. **Veja as notícias oficiais do Minecraft** para saber como conseguir.",
+   "shortPt": "**Capa nova.** Veja as notícias oficiais do Minecraft para conseguir.",
+   "obtainFr": "Une nouvelle cape, **Winter Wings Cape**, a été repérée sur le wiki Minecraft. **Consultez les actualités officielles de Minecraft** pour savoir comment l’obtenir.",
+   "shortFr": "**Nouvelle cape.** Consultez les actualités officielles de Minecraft pour l’obtenir.",
+   "obtainDe": "Ein neuer Umhang, **Winter Wings Cape**, wurde im Minecraft-Wiki gefunden. **Sieh in den offiziellen Minecraft-News nach**, wie du ihn bekommst.",
+   "shortDe": "**Neuer Umhang.** Sieh in den offiziellen Minecraft-News nach, wie du ihn bekommst.",
+   "obtainRu": "В вики Minecraft появился новый плащ — **Winter Wings Cape**. **Как его получить, смотрите в официальных новостях Minecraft**.",
+   "shortRu": "**Новый плащ.** Как получить — в официальных новостях Minecraft."
+  },
   "yearn": {
    "apiAlias": "Yearn",
    "availability": "ended",
@@ -1558,6 +1648,45 @@
    "textFr": "Moonlight Trail Cape : la promotion est terminée.",
    "textDe": "Moonlight Trail Cape: die Aktion ist beendet.",
    "textRu": "Moonlight Trail Cape: акция завершена."
+  },
+  "20261222-0005-cold-shoulder-new": {
+   "at": "2026-12-22T00:05:49Z",
+   "type": "new",
+   "capeId": "cold-shoulder",
+   "capeName": "Cold Shoulder Cape",
+   "textEn": "Cold Shoulder Cape: a new cape was found.",
+   "textHe": "Cold Shoulder Cape: נמצאה גלימה חדשה.",
+   "textEs": "Cold Shoulder Cape: se encontró una capa nueva.",
+   "textPt": "Cold Shoulder Cape: uma capa nova foi encontrada.",
+   "textFr": "Cold Shoulder Cape : une nouvelle cape a été repérée.",
+   "textDe": "Cold Shoulder Cape: ein neuer Umhang wurde gefunden.",
+   "textRu": "Cold Shoulder Cape: найден новый плащ."
+  },
+  "20261222-0005-pounce-new": {
+   "at": "2026-12-22T00:05:49Z",
+   "type": "new",
+   "capeId": "pounce",
+   "capeName": "Pounce Cape",
+   "textEn": "Pounce Cape: a new cape was found.",
+   "textHe": "Pounce Cape: נמצאה גלימה חדשה.",
+   "textEs": "Pounce Cape: se encontró una capa nueva.",
+   "textPt": "Pounce Cape: uma capa nova foi encontrada.",
+   "textFr": "Pounce Cape : une nouvelle cape a été repérée.",
+   "textDe": "Pounce Cape: ein neuer Umhang wurde gefunden.",
+   "textRu": "Pounce Cape: найден новый плащ."
+  },
+  "20261222-0005-winter-wings-new": {
+   "at": "2026-12-22T00:05:49Z",
+   "type": "new",
+   "capeId": "winter-wings",
+   "capeName": "Winter Wings Cape",
+   "textEn": "Winter Wings Cape: a new cape was found.",
+   "textHe": "Winter Wings Cape: נמצאה גלימה חדשה.",
+   "textEs": "Winter Wings Cape: se encontró una capa nueva.",
+   "textPt": "Winter Wings Cape: uma capa nova foi encontrada.",
+   "textFr": "Winter Wings Cape : une nouvelle cape a été repérée.",
+   "textDe": "Winter Wings Cape: ein neuer Umhang wurde gefunden.",
+   "textRu": "Winter Wings Cape: найден новый плащ."
   }
  }
 }
