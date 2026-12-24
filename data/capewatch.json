@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "status": {
-  "lastCheckAt": "2026-12-23T22:37:04Z",
-  "lastResult": "0 new, 0 changed",
-  "capeCount": 54
+  "lastCheckAt": "2026-12-24T13:19:37Z",
+  "lastResult": "1 new, 0 changed",
+  "capeCount": 55
  },
  "capes": {
   "15th-anniversary": {
@@ -65,6 +65,35 @@
    "textureId": "7c418dfbd37412a55e9f1425c9807a591ad10cf71b1edb576a587be9114c277f",
    "wikiTitle": "Aurora Cape",
    "remindedAt": "2026-10-13T13:39:35Z"
+  },
+  "avalanche": {
+   "name": "Avalanche Cape",
+   "wikiTitle": "Avalanche Cape",
+   "editions": [
+    "java",
+    "bedrock"
+   ],
+   "category": "other",
+   "availability": "announced",
+   "availableFrom": null,
+   "availableUntil": null,
+   "releaseDate": "2026-12-24",
+   "source": "robot",
+   "detectedAt": "2026-12-24T13:19:37Z",
+   "obtainEn": "A new cape, **Avalanche Cape**, was found on the Minecraft Wiki. **Check the official Minecraft news** for how to get it.",
+   "shortEn": "**New cape.** Check the official Minecraft news for how to get it.",
+   "obtainHe": "נמצאה גלימה חדשה, **Avalanche Cape**, בוויקי של Minecraft. **בדקו בחדשות הרשמיות של Minecraft** איך משיגים אותה.",
+   "shortHe": "**גלימה חדשה.** בדקו בחדשות הרשמיות של Minecraft איך משיגים אותה.",
+   "obtainEs": "Se encontró una capa nueva, **Avalanche Cape**, en la wiki de Minecraft. **Consulta las noticias oficiales de Minecraft** para saber cómo conseguirla.",
+   "shortEs": "**Capa nueva.** Consulta las noticias oficiales de Minecraft para conseguirla.",
+   "obtainPt": "Uma capa nova, **Avalanche Cape**, foi encontrada na wiki do Minecraft. **Veja as notícias oficiais do Minecraft** para saber como conseguir.",
+   "shortPt": "**Capa nova.** Veja as notícias oficiais do Minecraft para conseguir.",
+   "obtainFr": "Une nouvelle cape, **Avalanche Cape**, a été repérée sur le wiki Minecraft. **Consultez les actualités officielles de Minecraft** pour savoir comment l’obtenir.",
+   "shortFr": "**Nouvelle cape.** Consultez les actualités officielles de Minecraft pour l’obtenir.",
+   "obtainDe": "Ein neuer Umhang, **Avalanche Cape**, wurde im Minecraft-Wiki gefunden. **Sieh in den offiziellen Minecraft-News nach**, wie du ihn bekommst.",
+   "shortDe": "**Neuer Umhang.** Sieh in den offiziellen Minecraft-News nach, wie du ihn bekommst.",
+   "obtainRu": "В вики Minecraft появился новый плащ — **Avalanche Cape**. **Как его получить, смотрите в официальных новостях Minecraft**.",
+   "shortRu": "**Новый плащ.** Как получить — в официальных новостях Minecraft."
   },
   "bacon": {
    "apiAlias": null,
@@ -1687,6 +1716,19 @@
    "textFr": "Winter Wings Cape : une nouvelle cape a été repérée.",
    "textDe": "Winter Wings Cape: ein neuer Umhang wurde gefunden.",
    "textRu": "Winter Wings Cape: найден новый плащ."
+  },
+  "20261224-1319-avalanche-new": {
+   "at": "2026-12-24T13:19:37Z",
+   "type": "new",
+   "capeId": "avalanche",
+   "capeName": "Avalanche Cape",
+   "textEn": "Avalanche Cape: a new cape was found.",
+   "textHe": "Avalanche Cape: נמצאה גלימה חדשה.",
+   "textEs": "Avalanche Cape: se encontró una capa nueva.",
+   "textPt": "Avalanche Cape: uma capa nova foi encontrada.",
+   "textFr": "Avalanche Cape : une nouvelle cape a été repérée.",
+   "textDe": "Avalanche Cape: ein neuer Umhang wurde gefunden.",
+   "textRu": "Avalanche Cape: найден новый плащ."
   }
  }
 }
