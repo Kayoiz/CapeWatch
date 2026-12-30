@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "status": {
-  "lastCheckAt": "2026-12-29T23:08:59Z",
-  "lastResult": "0 new, 0 changed",
+  "lastCheckAt": "2026-12-30T13:43:53Z",
+  "lastResult": "0 new, 1 changed",
   "capeCount": 55
  },
  "capes": {
@@ -552,7 +552,8 @@
    "shortRu": "**Автоматически**, если вы играли в **Minecraft Dungeons** и войдёте в **Dungeons II**.",
    "source": "baseline",
    "textureId": "bb384a1079b9a6f2811520c7991b6e8150d02e5a96457e44509e30822f72f38e",
-   "wikiTitle": "Hero Cape"
+   "wikiTitle": "Hero Cape",
+   "remindedAt": "2026-12-30T13:43:53Z"
   },
   "home": {
    "apiAlias": "Home",
@@ -1729,6 +1730,19 @@
    "textFr": "Avalanche Cape : une nouvelle cape a été repérée.",
    "textDe": "Avalanche Cape: ein neuer Umhang wurde gefunden.",
    "textRu": "Avalanche Cape: найден новый плащ."
+  },
+  "20261230-1343-hero-ending": {
+   "at": "2026-12-30T13:43:53Z",
+   "type": "ending",
+   "capeId": "hero",
+   "capeName": "Hero Cape",
+   "textEn": "Hero Cape: the promotion ends within 48 hours.",
+   "textHe": "Hero Cape: המבצע נגמר בתוך 48 שעות.",
+   "textEs": "Hero Cape: la promoción termina en menos de 48 horas.",
+   "textPt": "Hero Cape: a promoção acaba em menos de 48 horas.",
+   "textFr": "Hero Cape : la promotion se termine dans moins de 48 heures.",
+   "textDe": "Hero Cape: die Aktion endet in weniger als 48 Stunden.",
+   "textRu": "Hero Cape: акция закончится в течение 48 часов."
   }
  }
 }
