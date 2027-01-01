@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "status": {
-  "lastCheckAt": "2026-12-31T23:11:44Z",
-  "lastResult": "0 new, 0 changed",
+  "lastCheckAt": "2027-01-01T14:34:44Z",
+  "lastResult": "0 new, 1 changed",
   "capeCount": 55
  },
  "capes": {
@@ -523,7 +523,7 @@
      "ru": "примерно 31 декабря 2026 г. (точное время окончания не опубликовано)"
     }
    },
-   "availability": "available",
+   "availability": "ended",
    "availableFrom": "2026-09-29",
    "availableUntil": "2026-12-31",
    "category": "ownership",
@@ -1743,6 +1743,19 @@
    "textFr": "Hero Cape : la promotion se termine dans moins de 48 heures.",
    "textDe": "Hero Cape: die Aktion endet in weniger als 48 Stunden.",
    "textRu": "Hero Cape: акция закончится в течение 48 часов."
+  },
+  "20270101-1434-hero-ended": {
+   "at": "2027-01-01T14:34:44Z",
+   "type": "ended",
+   "capeId": "hero",
+   "capeName": "Hero Cape",
+   "textEn": "Hero Cape: the promotion has ended.",
+   "textHe": "Hero Cape: המבצע הסתיים.",
+   "textEs": "Hero Cape: la promoción terminó.",
+   "textPt": "Hero Cape: a promoção acabou.",
+   "textFr": "Hero Cape : la promotion est terminée.",
+   "textDe": "Hero Cape: die Aktion ist beendet.",
+   "textRu": "Hero Cape: акция завершена."
   }
  }
 }
